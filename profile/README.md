@@ -9,4 +9,4 @@ En Legio Labs hacemos software a medida, infraestructura y aplicaciones para adm
 
 ### Proyectos
 
-- **Pulgarcito**: gestión del parque móvil de la Diputación de León, con seguimiento GPS y visor 3D.
+- **Pulgarcito**: gestión del parque móvil, con seguimiento GPS y visor 3D.
